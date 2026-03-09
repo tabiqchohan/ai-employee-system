@@ -1,0 +1,10 @@
+---
+type: payment
+priority: normal
+---
+Title: Demo Task 3
+Description: This is a demo payment task to show autonomous operation
+Created: 2026-03-04 17:17:42
+
+---
+Autonomous operation task #3

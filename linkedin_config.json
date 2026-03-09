@@ -1,0 +1,13 @@
+{
+  "username": "your_linkedin_email",
+  "password": "your_linkedin_password",
+  "chrome_options": [
+    "--headless",
+    "--no-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-gpu",
+    "--window-size=1920,1080"
+  ],
+  "timeout": 10,
+  "polling_interval": 30
+}

@@ -1,0 +1,19 @@
+---
+task_id: 2026-02-13_001
+status: Needs_Action
+priority: Normal
+created: 2026-02-13
+description: "Draft email and social post for marketing campaign"
+type: "marketing"
+campaign_name: "Spring Sale Promotion"
+email_subject: "Exciting Spring Sale - Up to 50% Off!"
+email_recipient: "marketing@company.com"
+email_body: "We're excited to announce our Spring Sale with discounts up to 50% off on selected items. Shop now before the offer ends!"
+social_platform: "Twitter"
+social_content: "Spring is here! 🌸 Enjoy up to 50% off on our精选 items. Link in bio! #SpringSale #Discount #ShopNow"
+hashtags:
+  - "SpringSale"
+  - "Discount"
+  - "ShopNow"
+  - "SpringVibes"
+---

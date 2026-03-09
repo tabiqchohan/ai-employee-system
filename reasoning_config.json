@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "max_complexity_for_reasoning": "high",
+  "logging_level": "INFO",
+  "max_retries": 3
+}

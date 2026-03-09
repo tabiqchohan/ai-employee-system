@@ -1,0 +1,9 @@
+{
+  "overwrite": [
+    "com.marauders.map",
+    "com.midas.blueprint",
+    "com.platinum.core",
+    "com.silver.core",
+    "com.gold.core"
+  ]
+}

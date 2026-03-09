@@ -1,0 +1,9 @@
+---
+type: email
+subject: Demo - Cloud to Local A2A Communication
+body: This is a demonstration of the A2A (Agent-to-Agent) communication system. The Cloud agent will process this and send an approval request to the Local agent for execution.
+recipient: demo@example.com
+priority: normal
+---
+This is the body of a demo task for the Platinum Tier AI Employee system.
+A2A communication ensures secure task delegation between Cloud and Local agents.

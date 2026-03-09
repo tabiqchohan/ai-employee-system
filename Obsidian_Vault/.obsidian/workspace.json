@@ -1,0 +1,51 @@
+{
+  "main": {
+    "id": "workspace-main",
+    "type": "split",
+    "children": [
+      {
+        "id": "workspace-main-1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "workspace-main-2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": null,
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "workspace-left",
+    "type": "split",
+    "children": [
+      {
+        "id": "workspace-left-1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "workspace-left-2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  }
+}

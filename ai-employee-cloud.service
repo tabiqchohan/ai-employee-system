@@ -1,0 +1,26 @@
+[Unit]
+Description=AI Employee Cloud Agent
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=10
+User=aiuser
+WorkingDirectory=/opt/ai-employee
+ExecStart=/opt/ai-employee/run_cloud_agent.sh
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=ai-employee-cloud
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadOnlyDirectories=/
+ReadWritePaths=/opt/ai-employee/Logs /opt/ai-employee/Updates /opt/ai-employee/Done /opt/ai-employee/In_Progress /opt/ai-employee/Needs_Action /opt/ai-employee/Pending_Approval
+
+[Install]
+WantedBy=multi-user.target
